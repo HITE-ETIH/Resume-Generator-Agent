@@ -47,17 +47,12 @@ model2 = ChatGroq(
     api_key = GROQ_API_KEY
 )
 
-# Step 4: Model and Agent creation
-
-model1 = ChatGoogleGenerativeAI(
-    model='gemini-3.5-flash-lite',
-    google_api_key = GOOGLE_API_KEY
+# =================Agent with tool=============
+agent = create_agent(
+    model = model1, # can be model2 also,
+    tools = [search_latest_news]
 )
 
-model2 = ChatGroq(
-    model = "qwen/qwen3.6-27b",
-    api_key = GROQ_API_KEY
-)
 
 
 # Let's Generate Promt for Resume using model
