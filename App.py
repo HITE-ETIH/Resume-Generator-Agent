@@ -15,9 +15,9 @@ from langchain.agents import create_agent
 # =============== FRONTEND ===============
 st.title("AI RESUME GENERATION")
 
-GOOGLE_API_KEY = st.sidebar.txt_input("Google Api Key", type = 'password')
-GROQ_API_KEY = st.sidebar.txt_input("Groq Api Key", type = 'password')
-TAVILY_API_KEY = st.sidebar.txt_input("Tavily Api Key", type = 'password')
+GOOGLE_API_KEY = st.sidebar.text_input("Google Api Key", type = 'password')
+GROQ_API_KEY = st.sidebar.text_input("Groq Api Key", type = 'password')
+TAVILY_API_KEY = st.sidebar.text_input("Tavily Api Key", type = 'password')
 
 if not GOOGLE_API_KEY:
   st.warning("Provide Google API Key")
